@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" role="img" aria-label="Illustration of a reader listening to an audiobook">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f3f3ec"/><stop offset="1" stop-color="#dce5d7"/></linearGradient><linearGradient id="coat" x2="1" y2="1"><stop stop-color="#28312f"/><stop offset="1" stop-color="#111817"/></linearGradient></defs>
+<rect width="900" height="660" rx="8" fill="url(#bg)"/><rect x="56" y="44" width="500" height="540" rx="4" fill="#d8ed79"/><circle cx="704" cy="155" r="111" fill="#f5f2e9"/><circle cx="704" cy="155" r="76" fill="none" stroke="#174d43" stroke-width="3" stroke-dasharray="4 12"/>
+<path d="M180 660c9-128 67-229 188-242h119c117 15 182 112 196 242" fill="url(#coat)"/>
+<path d="M295 428l135 101 140-100 36 231H264z" fill="#ece8d9"/><path d="M424 497l7 162h114l-15-200z" fill="#d5cdbb"/>
+<path d="M323 120c38-65 144-74 198-9 29 35 29 124 13 189-15 62-66 116-117 117-60 2-117-55-135-116-20-69-4-149 41-181z" fill="#a86649"/>
+<path d="M302 197c-7-77 33-147 100-157 62-10 124 30 136 94 6 32-4 61-20 80-1-44-16-62-41-72-37 35-99 45-175 37z" fill="#1b2422"/>
+<path d="M332 136c-28 18-47 52-47 90v93c0 72 58 130 130 130h9c72 0 130-58 130-130V226c0-69-53-122-124-122-41 0-76 11-98 32z" fill="none" stroke="#f3f1e9" stroke-width="20" stroke-linecap="round"/>
+<rect x="273" y="226" width="43" height="109" rx="20" fill="#244f45"/><rect x="516" y="226" width="43" height="109" rx="20" fill="#244f45"/><rect x="282" y="239" width="27" height="78" rx="13" fill="#d8ed79"/><rect x="523" y="239" width="27" height="78" rx="13" fill="#d8ed79"/>
+<path d="M371 286c12-9 24-9 36 0M448 286c12-9 24-9 36 0" fill="none" stroke="#342923" stroke-width="8" stroke-linecap="round"/><path d="M415 305l-8 43 24 4" fill="none" stroke="#784632" stroke-width="7" stroke-linecap="round"/><path d="M391 374c20 15 43 16 65 1" fill="none" stroke="#5c382f" stroke-width="7" stroke-linecap="round"/>
+<path d="M205 524l171-47 36 146-170 39z" fill="#fffdf5"/><path d="M376 477l150 44 7 145-121-41z" fill="#f7f3e7"/><path d="M376 477l1 193" stroke="#b6af9e" stroke-width="5"/><path d="M234 550l124-34M246 579l121-32M404 513l91 27M406 543l92 27" stroke="#aeb7a2" stroke-width="5" opacity=".8"/>
+<path d="M624 481h125m-80-80h120" stroke="#164a41" stroke-width="2" opacity=".45"/><text x="625" y="455" fill="#164a41" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">PRESS PLAY</text><circle cx="762" cy="400" r="24" fill="#164a41"/><path d="M756 388l17 12-17 12z" fill="#d8ed79"/>
+</svg>
